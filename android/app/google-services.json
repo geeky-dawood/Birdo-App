@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679722583193",
+    "project_id": "thebirdo-1164c",
+    "storage_bucket": "thebirdo-1164c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679722583193:android:61bef5c9d58f3c9d722408",
+        "android_client_info": {
+          "package_name": "com.thebirdo.thebirdo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO7VOa8XSUP5sHoGeLsBtV-KAx4tojabc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
